@@ -1,0 +1,12 @@
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/dist-ssr/
+
+# Claude Code
+.claude/
+
+# Frontend spec (dev reference, not project source)
+FRONTEND.md
